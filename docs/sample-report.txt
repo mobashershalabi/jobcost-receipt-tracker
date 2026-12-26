@@ -1,0 +1,75 @@
+
+JobCost Receipt Tracker - Expense Report
+=============================================
+
+Receipt Import Summary
+---------------------------------------------
+Receipts in ledger file:	0
+New receipts imported:		91
+Already in ledger (skipped):	0
+Invalid rows (not saved):	0
+Total receipts saved:		91
+Refunds taken off:		1 ($223.25)
+
+Monthly Spending by Category (2026-11)
+---------------------------------------------
+Materials:               $2,009.01  (47%)
+Supplies:                  $365.33  (9%)
+Tools:                     $116.31  (3%)
+Uncategorized:           $1,790.02  (42%)
+---------------------------------------------
+Month Total:             $4,280.67
+Largest Category:   Materials ($2,009.01)
+
+Project Cost vs. Budget
+---------------------------------------------
+Clay/Kizer Pro Shop (City of Austin): $3,999.84 spent of $1,950.00 budget (205%)
+	Status: OVER BUDGET	Over by: $2,049.84
+
+Nature & Science Center (City of Austin): $36,165.02 spent of $16,475.00 budget (220%)
+	Status: OVER BUDGET	Over by: $19,690.02
+
+Oakwood Chapel (City of Austin): $507.50 spent of $385.00 budget (132%)
+	Status: OVER BUDGET	Over by: $122.50
+
+Lions Golf Course (City of Austin): $4,334.70 spent of $11,650.00 budget (37%)
+	Status: ON TRACK	Remaining: $7,315.30
+
+Jimmy Clay Golf Course (City of Austin): $3,076.48 spent of $18,400.00 budget (17%)
+	Status: ON TRACK	Remaining: $15,323.52
+
+Turner/Roberts Rec Center (City of Austin): $1,395.01 spent of $14,500.00 budget (10%)
+	Status: ON TRACK	Remaining: $13,104.99
+
+Barton Springs Pool (City of Austin): $4,276.30 spent of $24,627.00 budget (17%)
+	Status: ON TRACK	Remaining: $20,350.70
+
+Year-to-Date Category Totals for Taxes (2026)
+---------------------------------------------
+Materials:              $10,520.64
+Subcontractors:         $33,923.50
+Supplies:                $6,407.44
+Tools:                     $116.31
+Uncategorized:           $2,786.96
+---------------------------------------------
+Year-to-Date Total:     $53,754.85
+
+Possible Duplicate Receipts
+---------------------------------------------
+No duplicate receipts found.
+
+Business Recommendations
+---------------------------------------------
+1. Clay/Kizer Pro Shop (City of Austin) is over budget by $2,049.84. Look at
+   what was bought and talk to the owner before buying more.
+2. Nature & Science Center (City of Austin) is over budget by $19,690.02. Look
+   at what was bought and talk to the owner before buying more.
+3. Oakwood Chapel (City of Austin) is over budget by $122.50. Look at what was
+   bought and talk to the owner before buying more.
+4. Materials was 47% of 2026-11 spending. Compare supplier prices there first to
+   save the most money.
+5. Give a category to $2,786.96 of uncategorized receipts so the tax totals are
+   complete.
+=============================================
+Thank you for using the JobCost Receipt Tracker!
+

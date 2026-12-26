@@ -1,0 +1,30 @@
+{
+    "Oakwood Chapel": {
+        "spent": 507.5,
+        "receipts": 9
+    },
+    "Turner/Roberts Rec Center": {
+        "spent": 1395.01,
+        "receipts": 11
+    },
+    "Nature & Science Center": {
+        "spent": 36165.02,
+        "receipts": 16
+    },
+    "Lions Golf Course": {
+        "spent": 4334.7,
+        "receipts": 15
+    },
+    "Jimmy Clay Golf Course": {
+        "spent": 3076.48,
+        "receipts": 13
+    },
+    "Clay/Kizer Pro Shop": {
+        "spent": 3999.84,
+        "receipts": 18
+    },
+    "Barton Springs Pool": {
+        "spent": 4276.3,
+        "receipts": 9
+    }
+}

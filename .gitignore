@@ -1,0 +1,14 @@
+# Never commit credentials or secrets
+.env
+*.env
+*service-account*.json
+credentials.json
+*.key
+
+# Python and editor files
+__pycache__/
+.DS_Store
+.ipynb_checkpoints/
+data/expense_report.txt
+.pytest_cache/
+*.tmp

@@ -1,0 +1,37 @@
+[
+    {
+        "name": "Clay/Kizer Pro Shop",
+        "client": "City of Austin",
+        "budget": 1950.0
+    },
+    {
+        "name": "Nature & Science Center",
+        "client": "City of Austin",
+        "budget": 16475.0
+    },
+    {
+        "name": "Oakwood Chapel",
+        "client": "City of Austin",
+        "budget": 385.0
+    },
+    {
+        "name": "Lions Golf Course",
+        "client": "City of Austin",
+        "budget": 11650.0
+    },
+    {
+        "name": "Jimmy Clay Golf Course",
+        "client": "City of Austin",
+        "budget": 18400.0
+    },
+    {
+        "name": "Turner/Roberts Rec Center",
+        "client": "City of Austin",
+        "budget": 14500.0
+    },
+    {
+        "name": "Barton Springs Pool",
+        "client": "City of Austin",
+        "budget": 24627.0
+    }
+]
