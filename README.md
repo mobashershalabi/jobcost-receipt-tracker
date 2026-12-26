@@ -3,12 +3,14 @@
 <p align="center"><b>Know which property is over budget while there is still time to do something about it.</b></p>
 
 <p align="center">
-  <a href="docs/media/explainer.mp4"><img src="docs/media/explainer-preview.webp" width="860" alt="Animated preview: a real estate agent who works alone looks after seven properties. The receipts add up to 61 percent of the total budget, which looks fine, but three properties are already over. The tracker cleans up store names, takes a refund off the total and shows where every property stands"></a>
+  <a href="#explainer"><img src="docs/media/explainer-preview.webp" width="860" alt="Animated preview: a real estate agent who works alone looks after seven properties. The receipts add up to 61 percent of the total budget, which looks fine, but three properties are already over. The tracker cleans up store names, takes a refund off the total and shows where every property stands"></a>
 </p>
 
-<p align="center">
-  <b><a href="docs/media/explainer.mp4">▶ Watch the two-minute explainer with sound</a></b>
+<p align="center" id="explainer">
+  <b>▶ Watch the two-minute explainer with sound</b>
 </p>
+
+https://github.com/user-attachments/assets/e08985fa-c796-4179-92fb-22c60250669c
 
 <p align="center">
   <img alt="Python 3.9 or newer" src="https://img.shields.io/badge/Python-3.9%2B-3776AB">
